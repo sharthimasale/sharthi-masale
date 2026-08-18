@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sharthi Masale | घर के मसाले</title>
+
+<meta name="description" content="Sharthi Masale - घर के मसाले. लाल मिर्च, धनिया और हल्दी पाउडर.">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+
+<nav>
+<div class="brand">
+SHARTHI <span>MASALE</span>
+<small>घर के मसाले</small>
+</div>
+
+<div class="navlinks">
+<a href="#products">मसाले</a>
+<a href="#verify">पैक जाँचें</a>
+<a href="#about">हमारे बारे में</a>
+<a href="#contact">संपर्क</a>
+</div>
+</nav>
+
+<div class="hero-content">
+
+<div>
+<p class="eyebrow">PURE • FRESH • HYGIENIC</p>
+
+<h1>स्वाद जो घर जैसा लगे</h1>
+
+<p>
+Sharthi Masale — रोज़मर्रा के खाने के लिए
+साफ-सुथरे और स्वादिष्ट मसाले।
+</p>
+
+<a class="btn" href="#products">
+हमारे मसाले देखें
+</a>
+</div>
+
+<div class="hero-badge">
+घर के<br>
+<strong>मसाले</strong>
+</div>
+
+</div>
+</header>
+
+
+<main>
+
+<section id="products" class="section">
+
+<div class="section-head">
+
+<p class="eyebrow">OUR PRODUCTS</p>
+
+<h2>हमारे मसाले</h2>
+
+<p>
+शुरुआती collection — 50g, 100g और 200g packs.
+</p>
+
+</div>
+
+
+<div class="products">
+
+<article class="card chilli">
+
+<div class="product-art">🌶️</div>
+
+<h3>RED CHILLI POWDER</h3>
+
+<p>लाल मिर्च पाउडर</p>
+
+<span>50g • 100g • 200g</span>
+
+</article>
+
+
+<article class="card coriander">
+
+<div class="product-art">🌿</div>
+
+<h3>CORIANDER POWDER</h3>
+
+<p>धनिया पाउडर</p>
+
+<span>50g • 100g • 200g</span>
+
+</article>
+
+
+<article class="card turmeric">
+
+<div class="product-art">🟡</div>
+
+<h3>TURMERIC POWDER</h3>
+
+<p>हल्दी पाउडर</p>
+
+<span>50g • 100g • 200g</span>
+
+</article>
+
+</div>
+
+</section>
+
+
+<section id="verify" class="verify section">
+
+<div class="verify-box">
+
+<p class="eyebrow">GENUINE PRODUCT CHECK</p>
+
+<h2>अपना पैकेट जाँचें</h2>
+
+<p>
+पैकेट पर दिए Batch Number को नीचे डालकर जाँचें।
+</p>
+
+<div class="form">
+
+<input
+id="batch"
+type="text"
+placeholder="जैसे SM-MIR-26001"
+aria-label="Batch number"
+>
+
+<button onclick="verifyBatch()">
+Verify
+</button>
+
+</div>
+
+<div id="result" class="result"></div>
+
+</div>
+
+</section>
+
+
+<section id="about" class="section about">
+
+<div>
+
+<p class="eyebrow">ABOUT SHARTHI</p>
+
+<h2>घर के मसाले, अपनेपन के साथ</h2>
+
+</div>
+
+<p>
+Sharthi Masale एक घरेलू-स्वाद केंद्रित मसाला ब्रांड के रूप में
+तैयार किया जा रहा है। हमारा उद्देश्य साफ-सुथरी पैकिंग,
+भरोसेमंद sourcing और consistent taste के साथ रोज़मर्रा के
+मसाले उपलब्ध कराना है।
+</p>
+
+</section>
+
+
+<section id="contact" class="section contact">
+
+<div>
+
+<p class="eyebrow">CONTACT</p>
+
+<h2>सुझाव या शिकायत?</h2>
+
+<p>
+अपने पैकेट का Batch Number और product की फोटो के साथ
+हमसे संपर्क करें।
+</p>
+
+</div>
+
+
+<div class="contact-card">
+
+<p>
+<strong>WhatsApp:</strong> अपना नंबर यहाँ डालें
+</p>
+
+<p>
+<strong>Phone:</strong> अपना नंबर यहाँ डालें
+</p>
+
+<p>
+<strong>Email:</strong> अपना email यहाँ डालें
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+<div class="brand">
+SHARTHI <span>MASALE</span>
+<small>घर के मसाले</small>
+</div>
+
+<p>
+© 2026 Sharthi Masale. All rights reserved.
+</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
